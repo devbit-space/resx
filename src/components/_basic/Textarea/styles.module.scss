@@ -1,0 +1,11 @@
+.wrapper {
+  @apply w-full flex flex-col;
+
+  .content {
+    @apply focus:outline-none rounded-md border border-lightGrey focus:border-secondary p-10;
+  }
+
+  .error {
+    @apply text-danger;
+  }
+}

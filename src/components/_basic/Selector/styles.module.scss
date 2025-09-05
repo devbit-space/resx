@@ -1,0 +1,51 @@
+.wrapper {
+  @apply relative;
+
+  .label {
+    @apply block text-sm font-normal text-gray mb-1 px-5;
+  }
+
+  .buttonWrapper {
+    @apply relative text-sm w-full appearance-none rounded-md border border-gray px-12 py-12 shadow-sm focus:border-gray ring-gray bg-white;
+
+    &.error {
+      @apply border-red-600;
+    }
+
+    .textWrapper {
+      @apply flex justify-start text-start pr-25;
+
+      &.placeholder {
+        @apply text-gray;
+      }
+    }
+
+    .iconWrapper {
+      @apply absolute right-12 top-1/2 -translate-y-1/2 w-17 h-17 text-neutral-900;
+
+      .icon {
+        @apply rotate-90;
+      }
+    }
+  }
+}
+
+.menuWrapper {
+  @apply absolute w-full shadow-2xl bg-white rounded-md z-10 max-h-300 overflow-y-auto;
+
+  .optionWrapper {
+    @apply cursor-default select-none pl-10 pr-4 py-10 text-sm text-neutral-800 max-h-300;
+
+    &.select {
+      @apply bg-lightGrey;
+    }
+
+    &.active {
+      @apply bg-lightGrey;
+    }
+  }
+}
+
+.error {
+  @apply mt-1 text-sm text-danger px-5;
+}

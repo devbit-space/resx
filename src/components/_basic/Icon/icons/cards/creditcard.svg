@@ -1,0 +1,10 @@
+<svg viewBox="0 0 1240 1240">
+  <g fill="none" fill-rule="evenodd" stroke="#979797" transform="translate(197 355)">
+    <rect height="480" rx="59" stroke-width="50" width="795" x="25" y="25" />
+    <path d="m35 140h775" stroke-width="92" />
+    <g stroke-linecap="round" stroke-width="50">
+      <path d="m101 394h341" />
+      <path d="m611 394h-81" />
+    </g>
+  </g>
+</svg>

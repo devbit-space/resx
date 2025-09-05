@@ -1,0 +1,11 @@
+.modalWrapper {
+  @apply absolute top-0 right-0 z-50 h-full flex tablet:items-center items-end justify-center overflow-auto;
+
+  .modalContent {
+    @apply z-40 h-full w-full shadow-xl bg-white max-w-360;
+  }
+}
+
+.layer {
+  @apply fixed inset-0 bg-black bg-opacity-25 overflow-hidden;
+}

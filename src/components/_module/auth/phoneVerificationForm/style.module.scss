@@ -1,0 +1,27 @@
+.wrapper {
+  @apply w-full max-w-500 px-8 py-24;
+
+  .heading {
+    @apply font-semibold text-2xl text-secondary text-center;
+  }
+
+  .formBody {
+    @apply mt-48 space-y-48;
+  }
+
+  .modalContent {
+    @apply p-20 space-y-30;
+
+    .description {
+      @apply text-lg text-center;
+    }
+
+    .btnWrapper {
+      @apply flex flex-col tablet:flex-row gap-20 w-full justify-center;
+
+      .btn {
+        @apply w-full max-w-200;
+      }
+    }
+  }
+}

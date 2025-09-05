@@ -1,0 +1,95 @@
+.wrapper {
+  @apply relative;
+
+  .label {
+    @apply block text-sm font-normal text-lightGrey mb-1 px-5;
+  }
+
+  .comboBoxButton {
+    @apply w-full;
+
+    .inputWrapper {
+      @apply flex items-center text-sm w-full appearance-none rounded-md border border-gray px-12 py-12 bg-white;
+
+      &.error {
+        @apply block w-full appearance-none rounded-md border px-12 py-12 placeholder-gray shadow-sm text-sm border-red-500 text-red-500  ring-red-500;
+      }
+
+      .prefixIcon {
+        @apply w-17 h-15 text-lightGrey mr-5;
+      }
+
+      .input {
+        @apply focus:outline-none focus:ring-0 w-full;
+      }
+    }
+  }
+
+  .IconWrapper {
+    @apply absolute right-15 top-20 bg-white w-17 h-17;
+
+    .icon {
+      @apply rotate-90;
+    }
+  }
+
+  .selectedItemWrapper {
+    @apply flex gap-10 pt-10 flex-wrap;
+
+    .selectedItem,
+    .clearItem {
+      @apply flex items-center px-10 py-4 rounded-2xl bg-white border-lightGrey;
+
+      .selectedText {
+        @apply text-sm pr-5;
+      }
+      .icon {
+        @apply w-15 h-15;
+      }
+    }
+
+    .clearItem {
+      @apply bg-transparent;
+    }
+  }
+
+  .menuWrapper {
+    @apply absolute w-full shadow-2xl bg-white rounded-md max-h-265 z-10 py-10;
+
+    &.down {
+      @apply mt-5;
+    }
+
+    &.up {
+      @apply bottom-0 mb-55;
+    }
+
+    .optionWrapper {
+      @apply relative flex gap-10 items-center cursor-pointer select-none pl-10 pr-4 py-4 text-sm text-neutral-800 w-full;
+
+      &.select {
+        @apply bg-gray;
+      }
+
+      &.active {
+        @apply bg-lightGrey;
+      }
+
+      .rowItem {
+        @apply flex gap-10;
+
+        .iconContent {
+          @apply w-20 flex-none;
+
+          .checkIcon {
+            @apply w-20 h-20 text-secondary;
+          }
+        }
+      }
+    }
+  }
+
+  .error {
+    @apply mt-1 text-sm text-red-500 px-5;
+  }
+}

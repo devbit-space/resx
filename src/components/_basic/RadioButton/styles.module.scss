@@ -1,0 +1,15 @@
+.option {
+  @apply hidden;
+
+  &:checked + label .optionButton .active {
+    @apply absolute w-10 h-10 bg-secondary opacity-80 top-1/2 -translate-y-1/2 rounded-full right-1/2 translate-x-1/2;
+  }
+}
+
+.optionButton {
+  @apply w-20 h-20 inline-block rounded-full border border-secondary relative;
+}
+
+.label {
+  @apply text-sm pl-5 text-secondary whitespace-nowrap;
+}

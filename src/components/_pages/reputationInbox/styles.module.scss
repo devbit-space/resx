@@ -1,0 +1,323 @@
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  height: 100%; // ensure full height for stretching
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.leftPanel {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  width: 50%;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; // push pagination down
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.searchIcon {
+  color: #8c8d8bff;
+  width: 15px;
+  height: 15px;
+}
+
+.searchBar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.searchBar input,
+.searchBar select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.reviewList {
+  flex: 1; // take available space
+  overflow-y: auto;
+  margin-bottom: 10px; // spacing before pagination
+}
+
+.reviewItem {
+  display: flex;
+  gap: 10px;
+  flex-direction: row;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reviewItem:hover {
+  border-color: #aaa;
+}
+
+.active {
+  border: 2px solid #4f46e5;
+  background: #f9f9ff;
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 5px;
+
+  .itemInfoGroup {
+    display: flex;
+    gap: 25px;
+    .property {
+      color: #8c8d8bff;
+    }
+  }
+
+  .itemInfoAction {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    .date {
+      font-size: 13px;
+      color: #bdbdbc;
+    }
+  }
+
+  .icon {
+    width: 20px;
+    height: 20px;
+    fill: black;
+  }
+}
+
+.text {
+  font-size: 13px;
+  color: #555;
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-top: auto; // always sticks at bottom
+}
+
+.rightPanel {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.paginationBtn {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 50px;
+  padding-right: 50px;
+  border-radius: 6px;
+  color: black;
+  font-size: 15px;
+  border: 1px solid #ebebeaff;
+  background: #fff;
+  cursor: pointer;
+  opacity: 0.5;
+}
+
+.btn_active {
+  opacity: 1;
+}
+.previewWrapper {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  height: 40%;
+
+  .arrows {
+    width: 100%;
+    padding-top: 15px;
+    padding-left: 10%;
+    padding-right: 10%;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+.previewBox {
+  padding: 15px;
+  background: #fff;
+}
+
+.previewHeader {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+
+  .title {
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .source {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .property {
+    font-size: 14px;
+    color: #8c8d8bff;
+  }
+
+  .rating {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+
+    .ratingValue {
+      font-size: 16px;
+      font-weight: 500;
+    }
+  }
+}
+
+.tags {
+  display: flex;
+  padding-left: 10px;
+  padding-right: 10px;
+  gap: 30px;
+  margin-top: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: #9acd32;
+  color: white;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  flex: 1;
+  .icon {
+    width: 25px;
+    fill: white;
+    height: 25px;
+  }
+}
+
+.normalFace {
+  background-color: #f8b12eff;
+}
+.replyBox {
+  height: 60%;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  background: #fff;
+  text-align: center;
+
+  .textarea {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 12px;
+    padding-right: 12px;
+    font-family: Inter;
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 400;
+    color: #171a1fff;
+    background: #ffffffff;
+    border-radius: 6px;
+    border-width: 1px;
+    min-height: 300px;
+    border-color: #bcc1caff;
+    border-style: solid;
+
+    &:focus {
+      border-color: #4f46e5; /* Change the border color when focused */
+      box-shadow: none; /* Remove the default box-shadow/focus glow */
+    }
+
+    &:hover {
+      border-color: #aaa; /* Change the border color on hover */
+    }
+  }
+}
+
+.mainContentWrapper {
+  margin-left: 20%;
+  margin-right: 20%;
+  box-shadow:
+    0px 4px 9px #171a1f1c,
+    0px 0px 2px #171a1f1f;
+}
+.googleAuth {
+  padding: 10% 50px 15% 50px;
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.googleAuth p {
+  font-size: 14px;
+}
+.googleAuth img {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+.googleBtn {
+  background: #4285f4;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  font-family: "Inter";
+  font-size: 14px;
+  font-weight: 700;
+  background: #636ae8ff;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.googleBtn:hover {
+  background: #3367d6;
+}
+
+.select {
+  padding: 8px 30px 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  appearance: none;
+  background: url("/icons/arrow-down.svg") no-repeat right 10px center;
+  background-size: 14px;
+}
+
+.select:focus {
+  outline: none;
+  border-color: #ccc;
+  box-shadow: none;
+}

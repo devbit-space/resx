@@ -1,0 +1,64 @@
+.wrapper {
+  @apply w-full max-w-500 px-8;
+
+  .imageSection {
+    @apply w-full  bg-transparent flex flex-col items-center justify-center mb-30 p-30;
+    .logo {
+      z-index: 10;
+    }
+  }
+
+  .heading {
+    @apply mt-50 font-semibold text-[25px] text-black text-center font-[Archivo] tracking-wider;
+  }
+
+  .formBody {
+    @apply space-y-48;
+
+    .labelWrapper {
+      @apply text-black text-sm font-medium mb-10 font-[Inter];
+    }
+
+    .termsConfirm {
+      @apply flex flex-row items-start gap-8 mt-20 w-full text-secondary text-xs;
+
+      .checkBox {
+        @apply mt-1 text-secondary;
+      }
+
+      .termsCondition {
+        @apply text-xs tracking-wide;
+      }
+
+      .termsAccept {
+        @apply text-xs tracking-wide mt-10;
+      }
+    }
+    .divideWrapper {
+      @apply flex items-center !my-20;
+      .divider {
+        @apply flex-grow border-t border-[#DEE1E6FF];
+      }
+
+      .text {
+        @apply px-10 text-[#565E6CFF] text-sm font-medium !mt-0;
+      }
+    }
+    .buttonWrapper {
+      @apply mb-4 !mt-20;
+    }
+
+    .socialIconWrapper {
+      @apply flex flex-row justify-center space-x-30 !mt-20;
+      .googleWrapper {
+        @apply p-10 bg-[#F3F3F3FF] rounded-full cursor-pointer;
+      }
+      .msWrapper {
+        @apply p-10 bg-[#F3F3F3FF] rounded-full;
+      }
+    }
+    .text {
+      @apply text-center !mt-20;
+    }
+  }
+}

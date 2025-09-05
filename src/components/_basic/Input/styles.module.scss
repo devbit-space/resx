@@ -1,0 +1,37 @@
+.wrapper {
+  @apply w-full relative mb-4;
+
+  &.error {
+    @apply text-danger;
+
+    .label {
+      @apply text-danger;
+    }
+
+    .input {
+      @apply text-danger border-danger;
+    }
+  }
+
+  .label {
+    @apply text-gray text-sm mb-2;
+  }
+
+  .inputWrapper {
+    @apply relative flex items-center;
+  }
+
+  .iconInputWrapper {
+    @apply relative flex items-center bg-[#F3F4F6FF] pl-10 rounded-md;
+  }
+  .input {
+    @apply w-full pl-12 pr-12 py-10 bg-[#F3F4F6FF] border-0 outline-none;
+    .icon {
+      @apply absolute right-4 pointer-events-none flex items-center justify-center text-gray text-lg;
+    }
+  }
+
+  .error {
+    @apply text-danger text-sm mt-1;
+  }
+}

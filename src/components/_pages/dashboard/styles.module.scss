@@ -1,0 +1,425 @@
+.analyticsDashboard {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding: 1.5rem;
+  font-family: "Inter", sans-serif;
+}
+
+@media (min-width: 640px) {
+  .analyticsDashboard {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .analyticsDashboard {
+    padding: 2rem;
+  }
+}
+
+.dashboardContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.mainSection {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .mainSection {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.kpiInsightsSection {
+  grid-column: 1 / 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .kpiInsightsSection {
+    grid-column: 2 / 4;
+  }
+}
+
+/* Reusable Components */
+.card {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.cardTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 1rem;
+}
+
+.cardSubtitleContainer {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.cardSubtitle {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.dropdownIcon {
+  height: 1rem;
+  width: 1rem;
+  color: #94a3b8;
+  margin-left: 0.5rem;
+}
+
+.primaryButton {
+  background-color: #6366f1;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.5rem 2rem;
+  border-radius: 9999px;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition-property: background-color;
+  transition-duration: 200ms;
+}
+
+.primaryButton:hover {
+  background-color: #4f46e5;
+}
+
+.radialChartContainer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.centerIndex {
+  position: absolute;
+  text-align: center;
+}
+
+.indexLabel {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.indexValue {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.kpiCirclesContainer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+}
+
+.scoreCircleContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.scoreCircle {
+  position: relative;
+  width: 10rem;
+  height: 10rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+.scoreCircleInner {
+  background-color: #fff;
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+}
+
+.scoreCircleValue {
+  font-size: 1.5rem;
+  color: #1e293b;
+}
+
+.scoreCircleLabel {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Progress Bars */
+.progressBarContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+.progressBarLabel {
+  width: 7rem;
+  font-size: 0.875rem;
+  color: #334155;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.progressBarTrack {
+  flex: 1;
+  background-color: #e5e7eb;
+  border-radius: 9999px;
+  height: 0.5rem;
+}
+
+.progressBarFill {
+  height: 100%;
+  border-radius: 9999px;
+}
+
+.progressBarScore {
+  width: 2.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #334155;
+}
+
+/* AI Insights */
+.aiInsightsCard {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.aiInsightsHeader {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 640px) {
+  .aiInsightsHeader {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.aiInsightsHeaderText {
+  font-weight: 700;
+  color: #334155;
+}
+
+.aiInsightsHeaderTextRight {
+  font-weight: 700;
+  color: #334155;
+  text-align: right;
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .aiInsightsHeaderTextRight {
+    display: block;
+  }
+}
+
+.aiInsightsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.aiInsight {
+  display: flex;
+  align-items: center;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.aiInsight:last-child {
+  border-bottom: 0;
+}
+
+.aiInsightContent {
+  flex: 1;
+  padding-right: 1rem;
+}
+
+.aiInsightIndex {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #1a202c;
+}
+
+.aiInsightDescription {
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-top: 0.25rem;
+}
+
+.aiInsightMeta {
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.aiInsightDate {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.aiInsightButton {
+  margin-top: 0.5rem;
+  background-color: #e0e7ff;
+  color: #4f46e5;
+  padding: 0.25rem;
+  border-radius: 9999px;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aiInsightIcon {
+  height: 1rem;
+  width: 1rem;
+}
+
+/* Recent Experiences */
+.recentExperiencesCardMain {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.tagContainer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.scrollbarHide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbarHide::-webkit-scrollbar {
+  display: none;
+}
+
+.tagButton {
+  font-size: 0.875rem;
+  padding: 0.25rem 1rem;
+  border-radius: 9999px;
+  white-space: nowrap;
+  font-family: "Inter", sans-serif;
+}
+
+.tagButtonActive {
+  background-color: #1a202c;
+  color: #fff;
+}
+
+.tagButtonInactive {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.experiencesList {
+  display: flex;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  margin-left: -1rem;
+  padding-left: 1rem;
+  margin-right: -1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .experiencesList {
+    margin-left: 0;
+    padding-left: 0;
+    margin-right: 0;
+    padding-right: 0;
+  }
+}
+
+.recentExperienceCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: #f3f4f6;
+  min-width: 200px;
+  max-width: 200px;
+  margin-right: 1rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+@media (min-width: 1024px) {
+  .recentExperienceCard {
+    min-width: 250px;
+    max-width: 250px;
+  }
+}
+
+.recentExperienceMedia {
+  width: 100%;
+  height: 8rem;
+  border-radius: 0.375rem;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.recentExperienceImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recentExperienceText {
+  font-size: 0.75rem;
+  color: #4b5563;
+  font-style: italic;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  padding-bottom: 0.5rem;
+}

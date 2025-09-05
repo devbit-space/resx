@@ -1,0 +1,19 @@
+.wrapper {
+  @apply bg-secondary text-white rounded-md py-10 px-16 w-full flex items-center justify-center gap-16;
+
+  &.user {
+    @apply bg-primary;
+  }
+
+  &.driver {
+    @apply bg-secondary;
+  }
+
+  &.deactivated {
+    @apply bg-lightGrey text-secondary;
+  }
+
+  .icon {
+    @apply w-25 h-25;
+  }
+}

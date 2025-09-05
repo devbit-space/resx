@@ -1,0 +1,70 @@
+.wrapper {
+  @apply w-full;
+
+  .label {
+    @apply text-gray;
+
+    &.errorLabel {
+      @apply text-danger;
+    }
+  }
+
+  .comboBoxContent {
+    @apply relative mt-1;
+
+    .inputWrapper {
+      @apply relative w-full cursor-default overflow-hidden rounded-md bg-white text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-white/75 focus-visible:ring-offset-2 focus-visible:ring-offset-teal-300 border border-gray flex items-center;
+
+      &.errorInput {
+        @apply border-danger;
+      }
+
+      .input {
+        @apply w-full border-none py-12 pl-12 pr-36 rounded-md focus:outline-none focus:ring-0;
+
+        &.iconInput {
+          @apply pl-5;
+        }
+      }
+
+      .dropdownButton {
+        @apply absolute inset-y-0 right-12 flex items-center pr-2;
+
+        .arrowDown {
+          @apply h-17 w-17 rotate-90;
+        }
+      }
+    }
+
+    .errorMessage {
+      @apply mt-4 text-sm text-danger px-2;
+    }
+  }
+}
+
+.options {
+  @apply absolute mt-1 max-h-300 w-full overflow-auto rounded-md bg-white py-5 text-sm shadow-2xl ring-1 ring-black/5 focus:outline-none z-50;
+
+  .optionItem {
+    @apply relative select-none text-sm py-10 pl-10 pr-4 cursor-pointer text-neutral-800;
+
+    .selected {
+      @apply block truncate;
+    }
+
+    &.active {
+      @apply bg-lightGrey;
+    }
+
+    .selectedIconWrapper {
+      @apply absolute inset-y-0 right-16 flex items-center pl-3;
+    }
+
+    .check {
+      @apply w-20 h-20;
+    }
+  }
+  .notFound {
+    @apply relative cursor-default select-none px-4 py-2 text-gray;
+  }
+}

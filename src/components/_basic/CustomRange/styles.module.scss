@@ -1,0 +1,15 @@
+.line {
+  @apply h-6 w-[calc(100%_-_35px)] bg-lightGrey;
+}
+.roll {
+  @apply h-35 w-35 bg-white border border-secondary rounded-full focus:outline-none relative;
+
+  .valueBox {
+    @apply bg-white rounded-md w-max px-10 py-5 text-sm absolute left-1/2 -top-40 -translate-x-1/2 shadow-md;
+
+    &::after {
+      content: "";
+      @apply w-10 h-10 rotate-45 bg-white block absolute left-1/2 -translate-x-1/2;
+    }
+  }
+}

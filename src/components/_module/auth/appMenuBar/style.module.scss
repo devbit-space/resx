@@ -1,0 +1,49 @@
+.header {
+  @apply items-center justify-between w-full p-6 bg-white shadow-md fixed top-0 left-0 right-0 z-40 hidden tablet:flex;
+
+  .logo {
+    @apply font-bold text-lg tracking-wide text-black ml-10;
+  }
+
+  .nav {
+    @apply flex gap-15 items-center;
+
+    .navItem {
+      @apply text-gray text-[15px] hover:text-black font-medium transition;
+    }
+
+    .active {
+      @apply text-black border-b-2 border-black;
+    }
+  }
+}
+
+.avatarWrapper {
+  @apply relative;
+
+  .dropdown {
+    @apply absolute right-0 top-full mt-2 bg-white shadow-lg rounded-md p-10 z-50;
+  }
+
+  .dropdownItem {
+    @apply block w-full text-left px-10 py-5 text-sm text-gray hover:bg-gray transition !text-[15px];
+  }
+}
+
+.sidebar {
+  @apply fixed top-0 left-0 h-full w-170 bg-white shadow-xl z-50  flex-col flex tablet:hidden;
+  animation: slideIn 0.3s ease-out forwards;
+
+  .sidebarItem {
+    @apply text-gray text-[16px] font-medium px-10 py-5 rounded-md hover:bg-gray transition;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}

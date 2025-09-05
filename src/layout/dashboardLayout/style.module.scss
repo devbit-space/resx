@@ -1,0 +1,11 @@
+.wrapper {
+  @apply relative h-screen;
+
+  .body {
+    @apply h-screen pt-60;
+
+    .mainWrapper {
+      @apply p-10 h-full overflow-auto;
+    }
+  }
+}

@@ -1,0 +1,51 @@
+trigger:
+  branches:
+    include:
+      - sandbox
+
+pool:
+  vmImage: "ubuntu-latest"
+
+variables:
+  group: resx-frontend-prod
+  node_version: "20.16.0"
+
+steps:
+  - task: UseNode@1
+    inputs:
+      version: $(node_version)
+
+  - script: npm install --legacy-peer-deps
+    displayName: "Install dependencies"
+
+  - script: npm run build
+    displayName: "Build Next.js"
+
+  - script: npm prune --production
+    displayName: "Prune devDependencies"
+
+  - script: ls -R .next
+    displayName: "Verify .next folder contents"
+
+  - task: ArchiveFiles@2
+    displayName: "Archive build output"
+    inputs:
+      rootFolderOrFile: "$(System.DefaultWorkingDirectory)"
+      includeRootFolder: false
+      archiveFile: "$(Build.ArtifactStagingDirectory)/$(Build.BuildId).zip"
+      replaceExistingArchive: true
+
+  - task: PublishBuildArtifacts@1
+    displayName: "Publish Artifact"
+    inputs:
+      PathtoPublish: "$(Build.ArtifactStagingDirectory)"
+      ArtifactName: "drop"
+
+  - task: AzureWebApp@1
+    inputs:
+      azureSubscription: "resx-app-service"
+      appType: "webAppLinux"
+      appName: "resx-frontend"
+      package: "$(Build.ArtifactStagingDirectory)/$(Build.BuildId).zip"
+      ResourceGroupName: "ResXResource"
+      slotName: "staging"
